@@ -1,0 +1,13 @@
+header{
+    text-align: center; background-color: burlywood; color: darkcyan;
+    margin: 40px;
+}
+nav{
+    float: right; background-color: aliceblue; color: black
+}
+img{
+    height: 25%; width: 25%; float: right;
+}
+footer{
+    text-align: center;
+}
